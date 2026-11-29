@@ -1,0 +1,10 @@
+{
+  "id": "ballon-party",
+  "name": "Ballon-Party",
+  "version": "1.0.0",
+  "alter": "2+",
+  "spieler": 2,
+  "icon": "🎈",
+  "farbe": "#ff4d6d",
+  "beschreibung": "Ballons mit den Händen platzen lassen"
+}
